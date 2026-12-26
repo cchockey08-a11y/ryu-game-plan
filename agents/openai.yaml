@@ -1,0 +1,4 @@
+interface:
+  display_name: "一页游戏设计"
+  short_description: "从一句点子开始，逐步问清玩家体验、核心循环和第一版该做什么"
+  default_prompt: "请用 $ryu-game-plan 帮我把一个游戏点子整理成一页设计稿，先问我一个问题。"
