@@ -4,11 +4,35 @@
 
 ## 安装到 Codex
 
-1. 在 GitHub 点 **Code → Download ZIP**，然后解压。已经拿到压缩包的，直接解压即可。
-2. 找到直接包含 `SKILL.md` 的文件夹，命名为 `ryu-game-plan`。把整个文件夹放进游戏项目的 `.agents/skills/` 目录。目录不存在时可以新建。
-3. 在 Codex 打开这个项目，输入 `$ryu-game-plan`。如果技能列表还没刷新，重启 Codex 后再试。
+在 Codex 里打开游戏项目，**复制下面这一行，发到对话框**。如果出现安装提示，按提示确认即可。
+
+```text
+$skill-installer --repo cchockey08-a11y/ryu-game-plan --path . --name ryu-game-plan --dest .agents/skills
+```
+
+装好后，在这个项目里输入 `$ryu-game-plan`，试试下方的钓鱼游戏。
+
+<details>
+<summary>用 ChatGPT？直接上传 ZIP</summary>
+
+[下载技能 ZIP](https://github.com/cchockey08-a11y/ryu-game-plan/archive/refs/heads/main.zip)，不用解压。打开 [ChatGPT 技能页](https://chatgpt.com/skills)，点击「添加技能」→「从电脑上传」，选择刚下载的 ZIP。安装完成后，在对话框输入 `@`，搜索 `ryu-game-plan` 并选中它。
+
+</details>
+
+<details>
+<summary>Codex 提示没有写入权限？试试终端或手动安装</summary>
+
+如果已安装 Node.js 22.20 或更高版本，在游戏项目根目录打开终端，运行下面这条命令。
+
+```bash
+npx skills add cchockey08-a11y/ryu-game-plan -a codex
+```
+
+按提示完成安装。没有 Node.js 也可以[下载 ZIP](https://github.com/cchockey08-a11y/ryu-game-plan/archive/refs/heads/main.zip) 并解压，将包含 `SKILL.md` 的文件夹改名为 `ryu-game-plan`，放到项目的 `.agents/skills/` 下。
 
 安装后应能找到 `.agents/skills/ryu-game-plan/SKILL.md`。
+
+</details>
 
 ## 试试这一句
 
